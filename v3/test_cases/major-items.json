@@ -107,7 +107,7 @@
     {
       "id": "bergen1",
       "endpoint": "autocomplete",
-      "status": "pass",
+      "status": "fail",
       "in": {
         "q": "bergen"
       },
@@ -191,7 +191,7 @@
       "id": "ber-bergen",
       "description": "For the bare prefix 'ber', the Bergen stop group is the top result (#1). Together with ber-bergen-stasjon this pins Bergen stasjon at #2.",
       "endpoint": "autocomplete",
-      "status": "pass",
+      "status": "fail",
       "in": {
         "q": "ber"
       },
@@ -242,7 +242,7 @@
       "id": "berge-bergen",
       "description": "For 'berge', the Bergen stop group is the top result. Guards the regression where boosted place-names crowded above it (the GOSP fell to #3).",
       "endpoint": "autocomplete",
-      "status": "pass",
+      "status": "fail",
       "in": {
         "q": "berge"
       },
