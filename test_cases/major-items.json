@@ -100,7 +100,7 @@
     {
       "id": "bergen1",
       "endpoint": "autocomplete",
-      "status": "fail",
+      "status": "pass",
       "in": {
         "text": "bergen"
       },
@@ -183,7 +183,7 @@
     {
       "id": "ber-bergen",
       "endpoint": "autocomplete",
-      "status": "fail",
+      "status": "pass",
       "in": {
         "text": "ber"
       },
@@ -231,7 +231,7 @@
     {
       "id": "berge-bergen",
       "endpoint": "autocomplete",
-      "status": "fail",
+      "status": "pass",
       "in": {
         "text": "berge"
       },
