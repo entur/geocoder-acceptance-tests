@@ -100,6 +100,63 @@
           }
         ]
       }
+    },
+    {
+      "id": "ber-bergen-from-oslo",
+      "description": "The app sends the user's position; from Oslo, nearby Ber* stops pushed Bergen off page 1 (Nov 2026).",
+      "endpoint": "autocomplete",
+      "status": "pass",
+      "in": {
+        "q": "ber",
+        "lat": 59.9113,
+        "lon": 10.74161
+      },
+      "expected": {
+        "priorityThresh": 1,
+        "properties": [
+          {
+            "id": "NSR:GroupOfStopPlaces:7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "berge-bergen-from-oslo",
+      "description": "Same as ber-bergen-from-oslo, competing with exact-name Berge stops.",
+      "endpoint": "autocomplete",
+      "status": "pass",
+      "in": {
+        "q": "berge",
+        "lat": 59.9113,
+        "lon": 10.74161
+      },
+      "expected": {
+        "priorityThresh": 3,
+        "properties": [
+          {
+            "id": "NSR:GroupOfStopPlaces:7"
+          }
+        ]
+      }
+    },
+    {
+      "id": "berg-oslo-stop-from-oslo",
+      "description": "Counterweight to the Bergen cases: the exact-name local stop stays first.",
+      "endpoint": "autocomplete",
+      "status": "pass",
+      "in": {
+        "q": "berg",
+        "lat": 59.9113,
+        "lon": 10.74161
+      },
+      "expected": {
+        "priorityThresh": 1,
+        "properties": [
+          {
+            "id": "NSR:StopPlace:59738"
+          }
+        ]
+      }
     }
   ]
 }

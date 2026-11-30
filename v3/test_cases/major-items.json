@@ -115,25 +115,26 @@
         "priorityThresh": 1,
         "properties": [
           {
-            "names": { "default": "Bergen sentrum" },
-            "id": "NSR:GroupOfStopPlaces:174"
+            "names": { "default": "Bergen" },
+            "id": "NSR:GroupOfStopPlaces:7"
           }
         ]
       }
     },
     {
       "id": "bergen1b",
+      "description": "Bergen sentrum yields to the Bergen group it shares stops with, but stays reachable by name.",
       "endpoint": "autocomplete",
       "status": "pass",
       "in": {
-        "q": "bergen"
+        "q": "bergen se"
       },
       "expected": {
-        "priorityThresh": 5,
+        "priorityThresh": 3,
         "properties": [
           {
-            "names": { "default": "Bergen" },
-            "id": "NSR:GroupOfStopPlaces:7"
+            "names": { "default": "Bergen sentrum" },
+            "id": "NSR:GroupOfStopPlaces:174"
           }
         ]
       }
@@ -187,7 +188,7 @@
       }
     },
     {
-      "id": "ber-bergen-sentrum",
+      "id": "ber-bergen",
       "description": "For the bare prefix 'ber', the Bergen stop group is the top result (#1). Together with ber-bergen-stasjon this pins Bergen stasjon at #2.",
       "endpoint": "autocomplete",
       "status": "pass",
@@ -198,14 +199,14 @@
         "priorityThresh": 1,
         "properties": [
           {
-            "id": "NSR:GroupOfStopPlaces:174"
+            "id": "NSR:GroupOfStopPlaces:7"
           }
         ]
       }
     },
     {
       "id": "ber-bergen-stasjon",
-      "description": "For the bare prefix 'ber', Bergen stasjon must be the #2 result, right after Bergen sentrum at #1 (see ber-bergen-sentrum). Guards the regression where per-type place-name importance buried real stops under a wall of small settlements (Bergen stasjon fell to ~#12).",
+      "description": "For the bare prefix 'ber', Bergen stasjon must be the #2 result, right after the Bergen stop group at #1 (see ber-bergen). Guards the regression where per-type place-name importance buried real stops under a wall of small settlements (Bergen stasjon fell to ~#12).",
       "endpoint": "autocomplete",
       "status": "pass",
       "in": {
@@ -238,7 +239,7 @@
       }
     },
     {
-      "id": "berge-bergen-sentrum",
+      "id": "berge-bergen",
       "description": "For 'berge', the Bergen stop group is the top result. Guards the regression where boosted place-names crowded above it (the GOSP fell to #3).",
       "endpoint": "autocomplete",
       "status": "pass",
@@ -249,7 +250,7 @@
         "priorityThresh": 1,
         "properties": [
           {
-            "id": "NSR:GroupOfStopPlaces:174"
+            "id": "NSR:GroupOfStopPlaces:7"
           }
         ]
       }
@@ -335,7 +336,7 @@
         "priorityThresh": 5,
         "properties": [
           {
-            "id": "NSR:GroupOfStopPlaces:174"
+            "id": "NSR:GroupOfStopPlaces:7"
           }
         ]
       }

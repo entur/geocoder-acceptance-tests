@@ -105,28 +105,29 @@
         "text": "bergen"
       },
       "expected": {
-        "priorityThresh": 10,
+        "priorityThresh": 1,
         "properties": [
           {
-            "name": "Bergen sentrum",
-            "id": "NSR:GroupOfStopPlaces:174"
+            "name": "Bergen",
+            "id": "NSR:GroupOfStopPlaces:7"
           }
         ]
       }
     },
     {
       "id": "bergen1b",
+      "description": "Bergen sentrum yields to the Bergen group it shares stops with, but stays reachable by name.",
       "endpoint": "autocomplete",
       "status": "pass",
       "in": {
-        "text": "bergen"
+        "text": "bergen se"
       },
       "expected": {
-        "priorityThresh": 5,
+        "priorityThresh": 3,
         "properties": [
           {
-            "name": "Bergen",
-            "id": "NSR:GroupOfStopPlaces:7"
+            "name": "Bergen sentrum",
+            "id": "NSR:GroupOfStopPlaces:174"
           }
         ]
       }
@@ -180,7 +181,7 @@
       }
     },
     {
-      "id": "ber-bergen-sentrum",
+      "id": "ber-bergen",
       "endpoint": "autocomplete",
       "status": "pass",
       "in": {
@@ -190,7 +191,7 @@
         "priorityThresh": 1,
         "properties": [
           {
-            "id": "NSR:GroupOfStopPlaces:174"
+            "id": "NSR:GroupOfStopPlaces:7"
           }
         ]
       }
@@ -228,7 +229,7 @@
       }
     },
     {
-      "id": "berge-bergen-sentrum",
+      "id": "berge-bergen",
       "endpoint": "autocomplete",
       "status": "pass",
       "in": {
@@ -238,7 +239,7 @@
         "priorityThresh": 1,
         "properties": [
           {
-            "id": "NSR:GroupOfStopPlaces:174"
+            "id": "NSR:GroupOfStopPlaces:7"
           }
         ]
       }
@@ -321,7 +322,7 @@
         "priorityThresh": 5,
         "properties": [
           {
-            "id": "NSR:GroupOfStopPlaces:174"
+            "id": "NSR:GroupOfStopPlaces:7"
           }
         ]
       }
