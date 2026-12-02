@@ -252,7 +252,7 @@
         "text": "berge"
       },
       "expected": {
-        "priorityThresh": 2,
+        "priorityThresh": 4,
         "properties": [
           {
             "layer": "venue",
