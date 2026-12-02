@@ -279,7 +279,7 @@
       "id": "berge-bergen-stasjon",
       "description": "For 'berge', Bergen stasjon is #2, right after the Bergen stop group. Guards the converter's hub lift (liftHubs): without it, exact-name Berge stops bury it.",
       "endpoint": "autocomplete",
-      "status": "fail",
+      "status": "pass",
       "in": {
         "q": "berge"
       },
@@ -296,7 +296,7 @@
       "id": "berg-bergen-stasjon",
       "description": "For 'berg', Bergen stasjon is in the top 5 (#4 when written), behind exact-name Berg stops. Guards the converter's hub lift (liftHubs).",
       "endpoint": "autocomplete",
-      "status": "fail",
+      "status": "pass",
       "in": {
         "q": "berg"
       },
