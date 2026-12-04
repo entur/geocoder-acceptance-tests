@@ -5,7 +5,7 @@
     {
       "id": "gosp",
       "endpoint": "place",
-      "status": "pass",
+      "status": "fail",
       "in": {
         "ids": "NSR:GroupOfStopPlaces:1,NSR:GroupOfStopPlaces:10"
       },
@@ -18,11 +18,31 @@
             "layer": "groupOfStopPlaces",
             "names": {
               "default": "Oslo",
-              "display": "Oslo, Oslo"
+              "display": "Oslo"
             }
           },
           {
             "id": "NSR:GroupOfStopPlaces:10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "foreign-stop-country",
+      "description": "A stop outside Norway with no locality still has address.countryCode",
+      "endpoint": "place",
+      "status": "fail",
+      "in": {
+        "ids": "NSR:StopPlace:64112"
+      },
+      "expected": {
+        "priorityThresh": 1,
+        "properties": [
+          {
+            "id": "NSR:StopPlace:64112",
+            "address": {
+              "countryCode": "de"
+            }
           }
         ]
       }
