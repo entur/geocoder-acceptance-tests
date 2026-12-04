@@ -5,7 +5,7 @@
     {
       "id": "gosp",
       "endpoint": "place",
-      "status": "fail",
+      "status": "pass",
       "in": {
         "ids": "NSR:GroupOfStopPlaces:1,NSR:GroupOfStopPlaces:10"
       },
@@ -31,7 +31,7 @@
       "id": "foreign-stop-country",
       "description": "A stop outside Norway with no locality still has address.countryCode",
       "endpoint": "place",
-      "status": "fail",
+      "status": "pass",
       "in": {
         "ids": "NSR:StopPlace:64112"
       },
