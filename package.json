@@ -16,7 +16,7 @@
     "v3nordic": "PELIAS_CONFIG=./pelias.json fuzzy-tester -e v3nordic -m 10 v3/test_cases/*.json"
   },
   "dependencies": {
-    "pelias-fuzzy-tester": "^4.2.1"
+    "pelias-fuzzy-tester": "^4.2.2"
   },
   "devDependencies": {
     "prettier": "^3.10.1"
