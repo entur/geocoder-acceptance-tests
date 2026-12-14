@@ -19,6 +19,6 @@
     "pelias-fuzzy-tester": "^4.2.2"
   },
   "devDependencies": {
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   }
 }
