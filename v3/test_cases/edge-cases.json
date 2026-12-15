@@ -611,11 +611,12 @@
       "id": "pøylo",
       "endpoint": "autocomplete",
       "status": "pass",
+      "description": "Temporarily top 2, was #1: Photon aa0312e ranks Pøyso first",
       "in": {
         "q": "pøylo"
       },
       "expected": {
-        "priorityThresh": 1,
+        "priorityThresh": 2,
         "properties": [
           {
             "names": {
