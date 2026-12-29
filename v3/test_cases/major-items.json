@@ -294,15 +294,14 @@
     },
     {
       "id": "berg-bergen-stasjon",
-      "description": "For 'berg', Bergen stasjon is in the top 5 (#4 when written), behind exact-name Berg stops. Guards the converter's hub lift (liftHubs). Temporarily top 20, was top 5: Photon aa0312e puts it at #16.",
+      "description": "For 'berg', Bergen stasjon is in the top 5 (#4 when written), behind exact-name Berg stops. Guards the converter's hub lift (liftHubs).",
       "endpoint": "autocomplete",
       "status": "pass",
       "in": {
-        "q": "berg",
-        "limit": 20
+        "q": "berg"
       },
       "expected": {
-        "priorityThresh": 20,
+        "priorityThresh": 5,
         "properties": [
           {
             "id": "NSR:StopPlace:59983"
