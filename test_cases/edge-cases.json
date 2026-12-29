@@ -448,6 +448,7 @@
       "id": "openaddresses-address",
       "endpoint": "autocomplete",
       "status": "pass",
+      "description": "Finds a house-number address. Asserted by postal code, which the street itself lacks, since addresses with equal scores come in no fixed order.",
       "in": {
         "text": "romsdalveien",
         "boundary.county_ids": "KVE:TopographicPlace:56",
@@ -458,7 +459,8 @@
         "priorityThresh": 20,
         "properties": [
           {
-            "housenumber": "2"
+            "street": "Romsdalveien",
+            "postalcode": "9537"
           }
         ]
       }
