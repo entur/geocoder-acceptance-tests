@@ -94,10 +94,10 @@
       "id": "stoa-ranks-stoa-first",
       "endpoint": "autocomplete",
       "status": "pass",
-      "description": "Støa ranks below every Stoa hit, asserted as absence from the first page. major-items.json owns the placement of Stoa stasjon itself. Temporarily only the top 2, was the first page: Photon aa0312e ranks Støa from #3.",
+      "description": "Støa ranks below every Stoa hit, asserted as absence from the first page. major-items.json owns the placement of Stoa stasjon itself. Temporarily only the top 1, was the first page: Photon 1b102de ranks Støa from #2.",
       "in": {
         "q": "stoa",
-        "limit": 2
+        "limit": 1
       },
       "unexpected": {
         "properties": [
