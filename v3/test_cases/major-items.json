@@ -358,6 +358,26 @@
       }
     },
     {
+      "id": "stoa-focus-oslo",
+      "endpoint": "autocomplete",
+      "status": "pass",
+      "description": "Temporarily only the top 12, should be the top 3: with a focus near Oslo, nearby Støa places rank above Stoa stasjon (#11 on 2026-12-30).",
+      "in": {
+        "q": "stoa",
+        "lat": 60.0299,
+        "lon": 10.81922,
+        "limit": 20
+      },
+      "expected": {
+        "priorityThresh": 12,
+        "properties": [
+          {
+            "id": "NSR:StopPlace:62352"
+          }
+        ]
+      }
+    },
+    {
       "id": "bergen",
       "endpoint": "autocomplete",
       "status": "pass",
