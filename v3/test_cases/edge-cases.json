@@ -424,6 +424,7 @@
     },
     {
       "id": "oslovägen",
+      "description": "Checks the country filter. Öslöv folds to the same letters and can rank first.",
       "endpoint": "autocomplete",
       "status": "pass",
       "in": {
@@ -431,7 +432,7 @@
         "countries": "se"
       },
       "expected": {
-        "priorityThresh": 1,
+        "priorityThresh": 3,
         "properties": [
           {
             "names": {
